@@ -1,0 +1,10 @@
+gradio
+google-generativeai
+sentence-transformers
+faiss-cpu
+pandas
+numpy
+pillow
+python-dotenv
+requests
+tqdm

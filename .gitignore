@@ -1,0 +1,12 @@
+# Archivos de sistema y entorno
+.env
+venv/
+__pycache__/
+*.DS_Store
+.vscode/
+
+# Ignorar archivos CSV pesados dentro de data
+data/*.csv
+
+# ¡IMPORTANTE! Permitir subir archivos ZIP (Excepción a la regla anterior si fuera necesario)
+!data/*.zip
